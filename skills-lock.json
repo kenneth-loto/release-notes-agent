@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "architect": {
+      "source": "JavaScript-Mastery-Pro/jsm-agent-skill",
+      "sourceType": "github",
+      "skillPath": "skills/architect/SKILL.md",
+      "computedHash": "686bd8b5606ad628da5cceced15b9c5155bff8f1666c7f8d0cd498fdd34dbb3f"
+    },
+    "nestjs-jest-prisma-testing": {
+      "source": "kenneth-loto/skills",
+      "sourceType": "github",
+      "skillPath": "skills/nestjs/nestjs-jest-prisma-testing/SKILL.md",
+      "computedHash": "1a99a2c92ac6887ce46e17d0457dafb13b24a5df9294884ea556b916aa20f62b"
+    },
+    "nestjs-jest-testing": {
+      "source": "kenneth-loto/skills",
+      "sourceType": "github",
+      "skillPath": "skills/nestjs/nestjs-jest-testing/SKILL.md",
+      "computedHash": "9bcba2ead288fd86e7678e4ee33af13e684fad28bc0556ff3178c3202d280a38"
+    },
+    "nestjs-patterns": {
+      "source": "kenneth-loto/skills",
+      "sourceType": "github",
+      "skillPath": "skills/nestjs/nestjs-patterns/SKILL.md",
+      "computedHash": "23d09bf4fc865070d0bf129e010b8d0e9f06494a14b4b2ab716e1eaa927099f5"
+    },
+    "nestjs-security": {
+      "source": "kenneth-loto/skills",
+      "sourceType": "github",
+      "skillPath": "skills/nestjs/nestjs-security/SKILL.md",
+      "computedHash": "f4ce3c6bae02c667632902a21cd7e39bb4ebc203e3a3d4e32a851545e7b444c7"
+    },
+    "recover": {
+      "source": "JavaScript-Mastery-Pro/jsm-agent-skill",
+      "sourceType": "github",
+      "skillPath": "skills/recover/SKILL.md",
+      "computedHash": "d789f53babb890247275f793cd72eac3295159819db878fdae5f1dbd21ff7d83"
+    },
+    "remember": {
+      "source": "JavaScript-Mastery-Pro/jsm-agent-skill",
+      "sourceType": "github",
+      "skillPath": "skills/remember/SKILL.md",
+      "computedHash": "5ab74d5ccf24c96c61292920fd980341b97846f52114710e18c519923cf874a1"
+    },
+    "review": {
+      "source": "JavaScript-Mastery-Pro/jsm-agent-skill",
+      "sourceType": "github",
+      "skillPath": "skills/review/SKILL.md",
+      "computedHash": "8838f4c248a8145dc9758a477ec4d6e9889b4a5ce96a60f85e5b54470bf0ff27"
+    }
+  }
+}
